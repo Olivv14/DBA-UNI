@@ -1,0 +1,66 @@
+:root {
+  --surface: #11131c;
+  --surface-dim: #11131c;
+  --surface-bright: #373942;
+  --surface-container-lowest: #0c0e16;
+  --surface-container-low: #191b24;
+  --surface-container: #1d1f28;
+  --surface-container-high: #282a33;
+  --surface-container-highest: #32343e;
+  --on-surface: #e1e1ee;
+  --on-surface-variant: #c3c5d8;
+  --outline: #8d90a1;
+  --outline-variant: #434655;
+  --primary: #b6c4ff;
+  --on-primary: #00277e;
+  --primary-container: #2e66ff;
+  --on-primary-container: #fdfaff;
+  --secondary: #4edea3;
+  --on-secondary: #003824;
+  --secondary-container: #00a572;
+  --on-secondary-container: #00311f;
+  --tertiary: #ffb95f;
+  --on-tertiary: #472a00;
+  --tertiary-container: #a36700;
+  --error: #ffb4ab;
+  --on-error: #690005;
+  --error-container: #93000a;
+  --on-error-container: #ffdad6;
+  --background: #11131c;
+  --on-background: #e1e1ee;
+  --radius-sm: 0.125rem;
+  --radius: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Geist", sans-serif;
+  background: var(--background);
+  color: var(--on-background);
+}
+
+.font-mono-data {
+  font-family: "Geist Mono", monospace;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface-container-highest);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--outline-variant);
+}

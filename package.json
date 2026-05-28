@@ -1,0 +1,23 @@
+{
+  "name": "zenbytes",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev --parallel",
+    "dev:api": "pnpm --filter @zenbytes/api dev",
+    "dev:web": "pnpm --filter @zenbytes/web dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "db:generate": "pnpm --filter @zenbytes/db generate",
+    "db:migrate": "pnpm --filter @zenbytes/db migrate",
+    "db:seed": "pnpm --filter @zenbytes/db seed",
+    "db:push": "pnpm --filter @zenbytes/db push"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
